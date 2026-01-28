@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body class="bg-gray-100">
+     <div class="flex justify-end p-5 m-2 space-x-4 mt-4 ">
+        <a href="frontpage.html" class="bg-blue-300 ">Home</a>
+        <a href="viewcertificate.html">Issue Certificate</a>
+    </div>
+    <h1 class="text-2xl font-bold">Certificate Dapp</h1>
+    
+    <div class="bg-white border ml-48 pl-10 space-y-3 pt-3 mr-200 mt-10">
+      <div>
+        <label for="" class="text-lg">Issue New Certificate</label>
+        </div>
+        <form action="">
+        <div class="">
+        
+       <label for=""  class="font-serif">Select Course*</label>
+       </div>
+        <select required class=" w-90 outline-1 h-8 text-sm font-thin pl-2">
+          <option value="course1 " selected >Certified Blockchain Associate</option>
+            <option value="course1 " selected >Certified Cyber Security</option>
+              <option value="course1 " selected >Certified PCB</option>
+        </select>
+        
+
+
+        <div>
+        <label for="" class="font-serif">Certificate ID*</label>
+        </div>
+        <input type="text" required placeholder="Certificate ID" class=" w-90 outline-1 h-8 text-sm font-thin pl-2 ">
+
+        <div>
+        <label for="" class="font-serif">Candidate Name*</label>
+        </div>
+        <input type="text" required placeholder="Name"  class=" w-90 outline-1 h-8 text-sm font-thin pl-2">
+
+        <div>
+ <label for=""  class="font-serif">Select Grade*</label>
+       </div>
+        <select class=" w-90 outline-1 h-8 text-sm font-thin pl-2">
+          <option value="grade "   selected >S</option>
+            <option value="grade " selected >A</option>
+              <option value="grade " selected >B</option>
+        </select>
+
+<div>
+        <label for="" class="font-serif">Issue Date</label></div>
+        <input type="date" required class="w-90 outline-1 h-8 text-sm font-thin">
+        <div>
+
+
+   <button class="bg-sky-300 mb-3 p-2 w-40 mt-4">Issue Certificate</button>
+        </div>
+    </div>
+</div>
+</form>
+</body>
+</html>

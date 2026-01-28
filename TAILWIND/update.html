@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body>
+      <div class="flex justify-between bg-purple-200">
+      <img src="images/kba.jpeg " alt="" class="w-15">
+      <ul class="flex justify-end space-x-6 p-8 bg-purple-200">
+         <li><a href="homepage.html">HOME</a></li>
+         <li><a href="courses.html">COURSES</a></li>
+         <li><a href="contactus.html">CONTACT US</a></li>
+         <li><a href="addcourse.html">ADD COURSE</a></li>
+         <li><a href="signuo.html">LOGOUT</a></li>
+      </ul>
+   </div>
+
+    <div class="justify-center w-full scroll mt-52 ">
+        <div class="border space-y-3 space-x-12 pl-4 w-100 m-auto rounded-md bg-purple-200">
+            <p class=" text-center text-purple-800 mt-3 text-2xl font-bold">Update Course</p>
+
+        <div>
+            <label for="">Course Name:</label>
+        </div>
+        <input type="text" placeholder="s122"  required class="outline-2 w-90 pl-2 bg-white">
+
+        <div>
+            <label for="">Course Type:</label>
+        </div>
+        <select name="Course Type" required class="outline-2 pt-2 w-90 pl-2 pb-1 bg-white">
+            <option value="price" selected class="">Hybrid</option>
+            <option value="price">Admin 1</option>
+            <option value="price">Admin 2</option>
+
+        </select>
+         <div>
+            <label for="">Description:</label>
+        </div>
+        <textarea placeholder="11q" required class="outline-2 w-90 pr-52 pl-2 bg-white"></textarea>
+
+        <div>
+            <label for="">Price:</label>
+        </div>
+        <select name="Price" class="outline-2 pt-2 w-90 pl-2 pb-1 bg-white">
+            <option value="price" selected class="">Rs 15000</option>
+            <option value="price">Admin 1</option>
+            <option value="price">Admin 2</option>
+
+        </select>
+
+ <button type="button" class="outline bg-purple-400 text-white mb-2 hover:bg-cyan-300 rounded-2xl p-2 w-90 ">Update
+                Course</button>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
